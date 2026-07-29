@@ -1,114 +1,118 @@
-<h1 align="center">Hi 👋, I'm Mukul Angira</h1>
-
-<h3 align="center">
-Backend Developer • FastAPI • Python • AI & Machine Learning Enthusiast
-</h3>
+<h1 align="center">
+  Hi 👋 I'm Mukul Angira
+</h1>
 
 <p align="center">
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=22&pause=1000&center=true&vCenter=true&width=700&lines=Backend+Developer;FastAPI+Developer;Python+Enthusiast;AI+%26+Machine+Learning+Learner;Building+Scalable+Applications" />
+  <img src="https://readme-typing-svg.demolab.com?font=Poppins&weight=700&size=28&duration=3500&pause=1000&color=00F5FF&center=true&vCenter=true&width=700&lines=Backend+Developer;FastAPI+Developer;Python+Developer;AI+%26+Machine+Learning+Enthusiast;Always+Learning+New+Things+🚀" />
+</p>
+
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:00F5FF,50:7B61FF,100:FF0080&height=220&section=header&text=Mukul%20Angira&fontSize=55&fontColor=ffffff&animation=fadeIn&fontAlignY=38"/>
 </p>
 
 ---
 
-## 🚀 About Me
+# 🚀 About Me
 
-- 💻 Backend Developer passionate about scalable backend systems
-- 🐍 Working with **Python & FastAPI**
-- 🗄️ Experienced with **MongoDB, Redis & MySQL**
-- 🤖 Currently learning **AI & Machine Learning**
-- 📚 Exploring **System Design & Cloud**
-- 🎯 Goal: Software Engineer at **Google**
-
----
-
-## 🛠 Tech Stack
-
-<p align="center">
-
-<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask"/><br><br>
-
-<img src="https://skillicons.dev/icons?i=javascript,typescript,react,nodejs"/><br><br>
-
-<img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis"/><br><br>
-
-<img src="https://skillicons.dev/icons?i=docker,git,github,linux,vscode,postman"/>
-
-</p>
+- 🔥 Backend Developer
+- 🐍 Python & FastAPI
+- 💾 MongoDB • Redis • MySQL
+- 🤖 AI & Machine Learning Learner
+- ☁️ Learning Docker & AWS
+- 🎯 Goal → Software Engineer @ Google
 
 ---
 
-## 📊 GitHub Stats
+# ⚡ Tech Stack
 
 <p align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Macangira&show_icons=true&theme=tokyonight"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Macangira&layout=compact&theme=tokyonight"/>
+<img src="https://skillicons.dev/icons?i=python,fastapi,django,flask,javascript,typescript,react,nodejs,mongodb,mysql,postgresql,redis,docker,git,linux,vscode,postman"/>
 
 </p>
 
 ---
 
-## 🔥 GitHub Streak
+# 📊 GitHub Stats
 
 <p align="center">
 
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Macangira&theme=tokyonight"/>
+<img height="170" src="https://github-readme-stats.vercel.app/api?username=Macangira&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Macangira&layout=compact&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 📈 Contribution Graph
+# 🔥 GitHub Streak
 
 <p align="center">
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Macangira&theme=tokyo-night"/>
+<img src="https://streak-stats.demolab.com?user=Macangira&theme=tokyonight&hide_border=true"/>
 
 </p>
 
 ---
 
-## 🏆 Featured Projects
+# 📈 Contribution Graph
 
-| Project | Description |
-|----------|-------------|
-| 🚀 Blogger API | Production-ready Blog REST API using FastAPI |
-| 💼 CRM Task Tracker | CRM Backend with Authentication & RBAC |
-| 💬 Real-Time Chat System | Live Chat using WebSockets |
-| 🌐 Backend Portfolio | Personal Portfolio Website |
-| 📚 Learning Management System | AI-powered Learning Platform |
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Macangira&theme=tokyo-night&hide_border=true"/>
+
+</p>
 
 ---
 
-## 🌱 Currently Learning
+# 🏆 Trophies
 
-- Artificial Intelligence
-- Machine Learning
-- System Design
-- Docker
-- AWS
+<p align="center">
+
+<img src="https://github-profile-trophy.vercel.app/?username=Macangira&theme=tokyonight&no-frame=true&column=4"/>
+
+</p>
 
 ---
 
-## 📫 Connect With Me
+# 🐍 Contribution Snake
 
-<p align="left">
+<p align="center">
+
+<img src="https://raw.githubusercontent.com/Platane/snk/output/github-contribution-grid-snake-dark.svg"/>
+
+</p>
+
+---
+
+# 🚀 Featured Projects
+
+⭐ Blogger API
+
+⭐ CRM Task Tracker
+
+⭐ Real-Time Chat System
+
+⭐ Backend Portfolio
+
+⭐ Learning Management System
+
+---
+
+# 🌍 Connect With Me
+
+<p align="center">
 
 <a href="https://github.com/Macangira">
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github"/>
 </a>
 
-<a href="mailto:mukulangira072@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
-</a>
-
-<a href="https://www.linkedin.com/in/mukul-angira-2ab970303/">
+<a href="https://linkedin.com/in/YOUR_LINKEDIN">
 <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin"/>
 </a>
 
-<a href="https://backend-portfolio-nfz7v0h0q-macangiras-projects.vercel.app/">
-<img src="https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&logo=vercel"/>
+<a href="mailto:YOUR_EMAIL">
+<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail"/>
 </a>
 
 </p>
@@ -117,7 +121,7 @@ Backend Developer • FastAPI • Python • AI & Machine Learning Enthusiast
 
 <p align="center">
 
-<img src="https://komarev.com/ghpvc/?username=Macangira&label=Profile%20Views&color=0e75b6&style=flat"/>
+<img src="https://komarev.com/ghpvc/?username=Macangira&label=Visitors&color=00F5FF"/>
 
 </p>
 
@@ -125,10 +129,6 @@ Backend Developer • FastAPI • Python • AI & Machine Learning Enthusiast
 
 <p align="center">
 
-> 💡 **"Code. Learn. Build. Repeat."**
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:FF0080,50:7B61FF,100:00F5FF&height=150&section=footer"/>
 
 </p>
-
-<h3 align="center">
-⭐ Thanks for visiting my profile ⭐
-</h3>
